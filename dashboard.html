@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Dashboard</title>
+    <link rel="stylesheet" href="style_dashboard.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">RESONANCE</div>
+            <ul class="side-nav">
+                <li><a href="home_page.html" class="active"><span class="icon">⌂</span> Home</a></li>
+                <li><a href="discover.html"><span class="icon">⚲</span> Search</a></li>
+                <li><a href="library.html"><span class="icon">≡</span> Your Library</a></li>
+            </ul>
+            <div class="divider"></div>
+            <ul class="side-nav">
+                <li><a href="#"><span class="icon">+</span> Create Playlist</a></li>
+                <li><a href="#"><span class="icon">♥</span> Liked Songs</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-view">
+            <header class="top-bar">
+                <div class="nav-buttons">
+                    <div class="nav-buttons">
+    <button class="nav-arrow" onclick="window.location.href='home_page.html'">❮</button>
+    <button class="nav-arrow">❯</button>
+</div>
+                    
+                </div>
+                <div class="user-profile">
+                    <img src="ME.jpeg" alt="User" class="profile-img">
+                </div>
+            </header>
+
+            <div class="content-padding">
+                <h1 id="greeting">Good Evening</h1>
+
+                <section class="shelf">
+                    <h2>Recently Played</h2>
+                    <div class="card-row">
+                        <div class="dash-card">
+                            <img src="dilli.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Ye Raatein Ye Mausam</h3>
+                            <p>Kishore Kumar, Asha Bhosle</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="ekla.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Ekla Ghor</h3>
+                            <p>Fossils</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="naaraz.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Tujhse Naaraz Nhi jindegi</h3>
+                            <p>Lata Mangeshkar, Anup Ghosal</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="tum.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Tum Hi Ho</h3>
+                            <p>Arijit Singh</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="coffee.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Coffee house er sei addata..</h3>
+                            <p>Manna Dey</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="seirate.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Sei Rate Rat Chilo Purnimar..</h3>
+                            <p>Kishore Kumar</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="gd.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Prithibi Hariye Gelo</h3>
+                            <p>Mohammad Aziz</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="shelf">
+                    <h2>Suggested for You</h2>
+                    <div class="card-row">
+                        <div class="dash-card">
+                            <img src="rb.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Retro Bengali Classics..</h3>
+                            <p>Kishor, Asha, Manna, RD and more</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="boliretro.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Timeless Bollywood</h3>
+                            <p>Mithun, Lata, Rajesh, and more</p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="mohin.jpg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Bengali Rockz</h3>
+                            <p>Fossils, Cactus, Shironamhin, Artcell and more..
+                            </p>
+                        </div>
+                        <div class="dash-card">
+                            <img src="arijit.jpeg" alt="Album Art">
+                            <button class="card-play-btn">▶</button>
+                            <h3>Arijit Classics</h3>
+                            <p>Arijit Singh</p>
+                        </div>
+                        <div class = "dash-card">
+                            <button id = "viewAllBtn">View All</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+<div class="player-bar">
+        <div class="track-info">
+            <img src="hamnet.jpg" alt="Track" class="track-icon">
+            <div>
+                <h4>Unknown Track</h4>
+                <p>Unknown Artist</p>
+            </div>
+        </div>
+        <div class="controls center-controls">
+            <button class="ctrl-btn">⏮</button>
+            <button id="mainPlayBtn" class="play-circle">▶</button>
+            <button class="ctrl-btn">⏭</button>
+        </div>
+        <div class="volume-control">
+            <span>🔊</span>
+            <div class="vol-bar"><div class="vol-fill"></div></div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Your Mix</title>
+    <link rel="stylesheet" href="style_mix.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">RESONANCE</div>
+        <ul class="nav-links">
+            <li><a href="home_page.html">Home</a></li>
+            <li><a href="discover.html">Discover</a></li>
+            <li><a href="your_mix.html">Your Mix</a></li>
+            <li><a href="dashboard.html" style="color: var(--primary-color); text-shadow: 0 0 10px rgba(255, 51, 102, 0.4);">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <div class="mix-container">
+        <section class="featured-mix">
+            <div class="featured-content glass-panel">
+                <div class="featured-text">
+                    <h2>Weekly Discovery</h2>
+                    <p>New music updated every Monday, tailored perfectly to your vibe.</p>
+                    <button class="btn-primary" id="featuredPlayBtn">Play Mix</button>
+                </div>
+                <div class="featured-artwork">
+                    <img src="rock.png" alt="Featured Mix" class="artwork-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="daily-mixes">
+            <h2>Made For You</h2>
+            <div class="mix-grid">
+                <div class="mix-card">
+                    <div class="mix-img-wrapper">
+                        <img src="kris.jpg" alt="Daily Mix 1">
+                        <div class="play-overlay">▶</div>
+                    </div>
+                    <h3>Devotional Mornings</h3>
+                    <p>Soothing devotionals & Bhajans..</p>
+                </div>
+                
+                <div class="mix-card">
+                    <div class="mix-img-wrapper">
+                        <img src="ret.avif" alt="Daily Mix 2">
+                        <div class="play-overlay">▶</div>
+                    </div>
+                    <h3>Retro Noon</h3>
+                    <p>Old Retros, Evergreen & Lo-Fi</p>
+                </div>
+
+                <div class="mix-card">
+                    <div class="mix-img-wrapper">
+                        <img src="jubin.jpg" alt="Daily Mix 3">
+                        <div class="play-overlay">▶</div>
+                    </div>
+                    <h3>Romantic Eve's</h3>
+                    <p>Romance, Bliss and More</p>
+                </div>
+
+                <div class="mix-card">
+                    <div class="mix-img-wrapper">
+                        <img src="fossils.jpg" alt="Daily Mix 4">
+                        <div class="play-overlay">▶</div>
+                    </div>
+                    <h3>Rocking Nights</h3>
+                    <p>Rock, jazz, and more</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="player-bar">
+        <div class="track-info">
+            <img src="hamnet.jpg" alt="Track" class="track-icon">
+            <div>
+                <h4>Unknown Track</h4>
+                <p>Unknown Artist</p>
+            </div>
+        </div>
+        <div class="controls center-controls">
+            <button class="ctrl-btn">⏮</button>
+            <button id="mainPlayBtn" class="play-circle">▶</button>
+            <button class="ctrl-btn">⏭</button>
+        </div>
+        <div class="volume-control">
+            <span>🔊</span>
+            <div class="vol-bar"><div class="vol-fill"></div></div>
+        </div>
+    </div>
+
+    <script src="mix.js"></script>
+</body>
+</html>

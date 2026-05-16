@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Discover</title>
+    <link rel="stylesheet" href="style_discover.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">RESONANCE</div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search artists, tracks...">
+            <button type="button" id="searchBtn" aria-label="Search">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>
+            </button>
+        </div>
+        <ul class="nav-links">
+            <li><a href="home_page.html">Home</a></li>
+            <li><a href="discover.html">Discover</a></li>
+            <li><a href="your_mix.html">Your Mix</a></li>
+            <li><a href="dashboard.html" style="color: var(--primary-color); text-shadow: 0 0 10px rgba(255, 51, 102, 0.4);">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <section class="discover-hero">
+        <h1>Explore the <span class="highlight">MUSICAL Universe</span></h1>
+    </section>
+
+    <section class="genre-section">
+        <div class="genre-grid">
+            <div class="genre-card pop">
+                <img src="pop.jpg" alt="Pop" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Pop</h3>
+            </div>
+            
+            <div class="genre-card electronic">
+                <img src="elec.jpg" alt="Electronic" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Electronic</h3>
+            </div>
+            
+            <div class="genre-card chill">
+                <img src="chill.jpg" alt="Chillwave" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Chillwave</h3>
+            </div>
+            
+            <div class="genre-card indie">
+                <img src="ind.jpg" alt="Indie" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Indie</h3>
+            </div>
+            
+            <div class="genre-card phonk">
+                <img src="ph.jpg" alt="Phonk" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Phonk</h3>
+            </div>
+            
+            <div class="genre-card jazz">
+                <img src="jz.jpg" alt="Jazz" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Jazz</h3>
+            </div>
+            <div class="genre-card classical">
+                <img src="clasi.jpg" alt="Classical" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Classical</h3>
+            </div>
+
+            <div class="genre-card devotional">
+                <img src="dev.jpg" alt="Devotional" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Devotional</h3>
+            </div>
+
+            <div class="genre-card instrumental">
+                <img src="ins.jpg" alt="Instrumental" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Instrumental</h3>
+            </div>
+
+            <div class="genre-card ambience">
+                <img src="amb.jpg" alt="Ambience" class="card-image">
+                <div class="card-overlay"></div>
+                <h3>Ambience</h3>
+            </div>
+        </div>
+    </section>
+
+    <div class="player-bar">
+        <div class="track-info">
+            <img src="hamnet.jpg" alt="Track" style="width: 56px; height: 56px; border-radius: 6px; object-fit: cover; box-shadow: 0 4px 10px rgba(0,0,0,0.5);">
+            <div>
+                <h4>Unknown Track</h4>
+                <p>Unknown Artist</p>
+            </div>
+        </div>
+        <div class="controls center-controls">
+            <button class="ctrl-btn">⏮</button>
+            <button id="mainPlayBtn" class="play-circle">▶</button>
+            <button class="ctrl-btn">⏭</button>
+        </div>
+        <div class="volume-control">
+            <span>🔊</span>
+            <div class="vol-bar"><div class="vol-fill"></div></div>
+        </div>
+    </div>
+
+    <script src="discover.js"></script>
+</body>
+</html>

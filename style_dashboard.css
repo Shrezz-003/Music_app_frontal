@@ -1,0 +1,160 @@
+:root {
+    --bg-deep: #0b0b13; 
+    --bg-surface: #151522; 
+    --bg-highlight: #2a2a40;
+    --primary-color: #FF3366; 
+    --secondary-color: #6B11FF; 
+    --text-main: #ffffff;
+    --text-muted: #9aa0b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Arial, sans-serif; }
+
+body { background-color: var(--bg-deep); color: var(--text-main); overflow: hidden; }
+
+.app-container {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    height: calc(100vh - 90px); 
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #05050a;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px; font-weight: 900; letter-spacing: 3px;
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+}
+
+.side-nav { list-style: none; display: flex; flex-direction: column; gap: 15px; }
+.side-nav a { 
+    color: var(--text-muted); text-decoration: none; font-size: 15px; font-weight: bold; 
+    display: flex; align-items: center; gap: 15px; transition: color 0.3s; 
+}
+.side-nav a:hover, .side-nav a.active { color: var(--text-main); }
+.side-nav a:hover .icon, .side-nav a.active .icon { color: var(--primary-color); }
+.icon { font-size: 20px; transition: color 0.3s; }
+
+.divider { height: 1px; background-color: rgba(255,255,255,0.1); margin: 10px 0; }
+
+/* Main Content Area */
+.main-view {
+    background: linear-gradient(to bottom, rgba(107, 17, 255, 0.15) 0%, var(--bg-deep) 30%);
+    overflow-y: auto;
+    position: relative;
+}
+
+.top-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 30px; position: sticky; top: 0;
+    background: rgba(11, 11, 19, 0.8); -webkit-backdrop-filter: blur(15px); backdrop-filter: blur(15px); z-index: 10;
+}
+
+.nav-buttons { display: flex; gap: 10px; }
+.nav-arrow { 
+    width: 35px; height: 35px; border-radius: 50%; background: rgba(0,0,0,0.5); 
+    border: none; color: #fff; cursor: pointer; transition: background 0.3s;
+}
+.nav-arrow:hover { background: var(--bg-highlight); }
+
+.user-profile {
+    width: 40px; height: 40px; border-radius: 50%; background: var(--bg-highlight);
+    overflow: hidden; cursor: pointer; border: 2px solid transparent; 
+    transition: 0.3s ease, transform 0.3s ease;
+}
+.user-profile:hover { transform: scale(1.1); border-color: var(--primary-color); }
+.profile-img { width: 100%; height: 100%; object-fit: cover; }
+
+.content-padding { padding: 30px; }
+#greeting { font-size: 32px; font-weight: 800; margin-bottom: 30px; }
+
+/* Shelves and Cards */
+.shelf { margin-bottom: 40px; }
+.shelf h2 { font-size: 22px; font-weight: bold; margin-bottom: 20px; }
+
+.card-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.dash-card {
+    background: var(--bg-surface); padding: 15px; border-radius: 12px;
+    transition: background 0.3s, transform 0.3s; cursor: pointer; position: relative;
+}
+.dash-card:hover { background: var(--bg-highlight); transform: translateY(-5px); }
+
+.dash-card img {
+    width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 8px;
+    margin-bottom: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.dash-card h3 { font-size: 16px; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dash-card p { font-size: 13px; color: var(--text-muted); }
+
+/* The Hover Play Button Trick */
+.card-play-btn {
+    position: absolute; bottom: 80px; right: 25px;
+    width: 45px; height: 45px; border-radius: 50%;
+    background: var(--primary-color); border: none; color: white;
+    font-size: 18px; cursor: pointer; display: flex; justify-content: center; align-items: center;
+    opacity: 0; transform: translateY(10px); transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(255, 51, 102, 0.4);
+}
+.dash-card:hover .card-play-btn { opacity: 1; transform: translateY(0); }
+.card-play-btn:hover { transform: scale(1.1) !important; background: var(--secondary-color); }
+
+/* THIS IS THE MISSING RULE THAT FIXES THE GIANT IMAGE */
+.track-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 6px;
+    object-fit: cover; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Player Bar Bottom */
+.player-bar { 
+    position: fixed; bottom: 0; width: 100%; height: 90px; 
+    background: rgba(11, 11, 19, 0.95); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); 
+    border-top: 1px solid rgba(255, 255, 255, 0.05); display: flex; justify-content: space-between; 
+    align-items: center; padding: 0 30px; z-index: 1000; 
+}
+
+.track-info { display: flex; align-items: center; gap: 15px; width: 30%; }
+.track-info h4 { font-size: 15px; margin-bottom: 3px; }
+.track-info p { color: var(--text-muted); font-size: 13px; }
+
+.center-controls { display: flex; align-items: center; gap: 20px; justify-content: center; width: 40%; }
+.ctrl-btn { background: transparent; border: none; color: var(--text-muted); font-size: 18px; cursor: pointer; transition: color 0.2s; }
+.ctrl-btn:hover { color: #fff; }
+
+.play-circle { 
+    width: 45px; height: 45px; border-radius: 50%; background: #fff; border: none; 
+    color: #000; font-size: 18px; display: flex; justify-content: center; align-items: center; 
+    cursor: pointer; transition: transform 0.2s; 
+}
+.play-circle:hover { transform: scale(1.05); }
+
+.volume-control { display: flex; align-items: center; gap: 10px; width: 30%; justify-content: flex-end; }
+.vol-bar { width: 100px; height: 4px; background: rgba(255,255,255,0.2); border-radius: 2px; cursor: pointer; position: relative; }
+.vol-fill { width: 60%; height: 100%; background: var(--primary-color); border-radius: 2px; transition: width 0.1s ease; }
+
+#viewAllBtn {
+    background: var(--bg-highlight);
+    border: none; color: white; padding: 10px 20px;
+    border-radius: 20px; cursor: pointer; transition: background 0.3s;
+    display: block; margin: 100px auto;
+}
+
+#viewAllBtn:hover {
+    background: var(--text-muted);
+}

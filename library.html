@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Your Library</title>
+    <link rel="stylesheet" href="style_library.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">RESONANCE</div>
+        <ul class="nav-links">
+            <li><a href="home_page.html">Home</a></li>
+            <li><a href="discover.html">Discover</a></li>
+            <li><a href="your_mix.html">Your Mix</a></li>
+            <li><a href="dashboard.html" style="color: var(--primary-color); text-shadow: 0 0 10px rgba(255, 51, 102, 0.4);">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <div class="library-container">
+        <header class="library-header">
+            <h1>Your Collection</h1>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="playlists">Playlists</button>
+                <button class="filter-btn" data-filter="artists">Artists</button>
+                <button class="filter-btn" data-filter="albums">Albums</button>
+            </div>
+        </header>
+
+        <section class="library-grid">
+            <div class="lib-card liked-songs wide-card item-playlists" style="background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8)), url('kishore2.webp') center/cover;">
+                <div class="liked-content">
+                    <div class="text-content">
+                        <h3>Most Liked Songs</h3>
+                        <p>142 mesmerizing tracks</p>
+                    </div>
+                    <button class="play-overlay-large">▶</button>
+                </div>
+            </div>
+
+            <div class="lib-card item-playlists">
+                <div class="card-img-box">
+                    <img src="playlist1.jpg" alt="Vibes">
+                    <div class="play-overlay">▶</div>
+                </div>
+                <h4>Late Night Code</h4>
+                <p>Playlist • You</p>
+            </div>
+
+            <div class="lib-card item-artists">
+                <div class="card-img-box circular">
+                    <img src="rup.jpg" alt="Artist">
+                    <div class="play-overlay">▶</div>
+                </div>
+                <h4>Fossils</h4>
+                <p>Rupam Islam</p>
+            </div>
+
+            <div class="lib-card item-albums">
+                <div class="card-img-box">
+                    <img src="ed.jpg" alt="Album">
+                    <div class="play-overlay">▶</div>
+                </div>
+                <h4>Ed Sherran</h4>
+                <p>Album • Divide</p>
+            </div>
+
+            <div class="lib-card item-playlists">
+                <div class="card-img-box">
+                    <img src="id.jpg" alt="Gym">
+                    <div class="play-overlay">▶</div>
+                </div>
+                <h4>Adrenaline Rush</h4>
+                <p>Playlist • Imagine Dragons</p>
+            </div>
+        </section>
+    </div>
+
+    <div class="player-bar">
+        <div class="track-info">
+            <img src="hamnet.jpg" alt="Track" class="track-icon">
+            <div>
+                <h4>Unknown Track</h4>
+                <p>Unknown Artist</p>
+            </div>
+        </div>
+        <div class="controls center-controls">
+            <button class="ctrl-btn">⏮</button>
+            <button id="mainPlayBtn" class="play-circle">▶</button>
+            <button class="ctrl-btn">⏭</button>
+        </div>
+        <div class="volume-control">
+            <span>🔊</span>
+            <div class="vol-bar"><div class="vol-fill"></div></div>
+        </div>
+    </div>
+
+    <script src="library.js"></script>
+</body>
+</html>
